@@ -34,7 +34,7 @@ export default defineConfig({
       build: {
         rollupOptions: {
           input: {
-            index: './src/framework/entry.rsc.tsx',
+            index: './src/framework/entry.rsc.hono.tsx',
           },
         },
       },
